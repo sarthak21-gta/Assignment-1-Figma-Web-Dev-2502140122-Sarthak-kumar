@@ -569,9 +569,14 @@ display:none;
 }
 
 .logo{
+display:flex;
 align-items:center;
 gap:10px;
 min-width:auto;
+}
+
+.logo::before{
+content:"";
 width:24px;
 height:24px;
 background:url("images/hamburger.webp") no-repeat center;
